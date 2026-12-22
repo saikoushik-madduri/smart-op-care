@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMART OP CARE - Appointment Slip</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef5fa;
+    margin: 0;
+    padding: 20px;
+    color: #183447;
+}
+
+.slip {
+    max-width: 600px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+}
+
+.header {
+    text-align: center;
+    background: #087e8b;
+    color: white;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.header h1 {
+    margin: 0 0 8px;
+}
+
+.header p {
+    margin: 0;
+}
+
+h2 {
+    text-align: center;
+    color: #087e8b;
+    margin: 25px 0;
+}
+
+.details p {
+    padding: 12px;
+    margin: 0;
+    border-bottom: 1px solid #e1e8ed;
+}
+
+.label {
+    font-weight: bold;
+}
+
+.note {
+    background: #fff4df;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .slip {
+        box-shadow: none;
+        margin: 0 auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="slip">
+
+    <div class="header">
+        <h1>🏥 SMART OP CARE</h1>
+        <p>Government Hospital OP Registration</p>
+    </div>
+
+    <h2>OP APPOINTMENT SLIP</h2>
+
+    <div class="details" id="appointmentDetails">
+    <p>Appointment details will load here.</p>
+</div>
+
+    <div class="note">
+        This is an academic project demonstration slip.
+        It is not an official hospital booking confirmation.
+    </div>
+
+</div>
+<script>
+const details = document.getElementById("appointmentDetails");
+
+try {
+    const encodedData = window.location.hash.substring(1);
+
+    if (encodedData) {
+        const patient = JSON.parse(decodeURIComponent(encodedData));
+
+        const fields = [
+            ["Token Number", patient.token],
+            ["Patient Name", patient.name],
+            ["Age", patient.age],
+            ["Phone", patient.phone],
+            ["Gender", patient.gender],
+            ["Hospital", patient.hospital],
+            ["Department", patient.department],
+            ["Appointment Date", patient.date],
+            ["Registration Type", patient.registrationType],
+            ["Waiting Time", patient.waitingTime]
+        ];
+
+        details.innerHTML = "";
+
+        fields.forEach(([label, value]) => {
+            if (value !== undefined && value !== null) {
+                const p = document.createElement("p");
+                const strong = document.createElement("span");
+
+                strong.className = "label";
+                strong.textContent = label + ": ";
+
+                p.appendChild(strong);
+                p.appendChild(document.createTextNode(value));
+                details.appendChild(p);
+            }
+        });
+    }
+} catch (error) {
+    details.textContent = "Invalid appointment details.";
+}
+</script>
+</body>
+</html>

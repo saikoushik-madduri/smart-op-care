@@ -1,0 +1,684 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART OP CARE</title>
+
+    <!-- Telugu Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style1.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a class="logo" href="#home">🏥 SMART OP CARE</a>
+
+    <nav>
+        <a href="#home" data-en="Home" data-te="హోమ్">Home</a>
+        <a href="#services" data-en="Services" data-te="సేవలు">Services</a>
+        <a href="#register" data-en="OP Registration" data-te="ఓపీ నమోదు">OP Registration</a>
+        <a href="#token" data-en="My Token" data-te="నా టోకెన్">My Token</a>
+        <a href="#queue" data-en="Live Queue" data-te="లైవ్ క్యూ">Live Queue</a>
+        <a href="#account">Patient Login</a>
+    </nav>
+
+    <div class="header-actions">
+        <select id="language" aria-label="Select language">
+            <option value="en">English</option>
+            <option value="te">తెలుగు</option>
+        </select>
+
+        <button type="button" id="voiceButton" class="voice-btn">
+            🔊 Voice
+        </button>
+    </div>
+</header>
+
+<main>
+     <!-- LOGIN SELECTION SCREEN -->
+<section id="loginSelection" class="section">
+
+    <div class="section-heading">
+        <h1>🏥 SMART OP CARE</h1>
+        <h2>Welcome to Smart OP Care</h2>
+        <p>Please select your login type</p>
+    </div>
+
+    <div class="account-grid">
+
+        <div class="account-card">
+            <h2>👤 Patient Login</h2>
+            <p>Register and manage your OP appointments.</p>
+
+            <button type="button"
+                    class="main-btn"
+                    onclick="showPatientLogin()">
+                Patient Login
+            </button>
+        </div>
+
+        <div class="account-card">
+            <h2>🛡️ Admin Login</h2>
+            <p>Access hospital queue management.</p>
+
+            <button type="button"
+                    class="main-btn"
+                    onclick="showAdminLogin()">
+                Admin Login
+            </button>
+        </div>
+
+    </div>
+
+</section>
+    <!-- HERO SECTION -->
+    <!-- PROFESSIONAL HOME DASHBOARD -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tag">
+            🏥 DIGITAL GOVERNMENT HEALTHCARE
+        </span>
+
+        <h1>
+            Welcome to SMART OP CARE
+        </h1>
+
+        <p>
+            A smart digital platform for Government Hospital
+            OP Registration, Digital Tokens and Queue Management.
+        </p>
+
+        <div class="dashboard-buttons">
+
+            <a href="#register" class="main-btn">
+                📋 Book OP Appointment
+            </a>
+
+            <a href="#queue" class="main-btn">
+                🎫 Check Queue Status
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-card">
+
+        <div class="hospital-icon">🏥</div>
+
+        <h2>Smart Healthcare Services</h2>
+
+        <p>Simple • Digital • Accessible</p>
+
+        <div class="dashboard-features">
+            <p>✓ Online OP Registration</p>
+            <p>✓ Digital Appointment Token</p>
+            <p>✓ Smart Queue Management</p>
+            <p>✓ Telugu & English Support</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- QUICK ACCESS DASHBOARD -->
+
+<section class="section" id="quickAccess">
+
+    <div class="section-heading">
+        <span class="small-tag">QUICK ACCESS</span>
+        <h2>Patient Dashboard</h2>
+        <p>Access important healthcare services easily.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <a href="#register" class="service-card">
+            <span class="service-icon">📋</span>
+            <h3>OP Registration</h3>
+            <p>Book your OP appointment.</p>
+        </a>
+
+        <a href="#token" class="service-card">
+            <span class="service-icon">🎫</span>
+            <h3>My Token</h3>
+            <p>View your appointment token.</p>
+        </a>
+
+        <a href="#queue" class="service-card">
+            <span class="service-icon">⏱️</span>
+            <h3>Queue Status</h3>
+            <p>Check the demo queue status.</p>
+        </a>
+
+        <a href="#account" class="service-card">
+            <span class="service-icon">👤</span>
+            <h3>My Profile</h3>
+            <p>View your patient account.</p>
+        </a>
+
+    </div>
+
+</section>
+    <!-- SERVICES SECTION -->
+    <section class="section" id="services">
+
+        <div class="section-heading">
+            <span class="small-tag">WHAT WE OFFER</span>
+            <h2>Our Smart Services</h2>
+        </div>
+
+        <div class="service-grid">
+
+            <article class="service-card">
+                <span class="service-icon">📋</span>
+                <h3>Online OP Registration</h3>
+                <p>Register for hospital appointments online.</p>
+            </article>
+
+            <article class="service-card">
+                <span class="service-icon">🎫</span>
+                <h3>Digital Token</h3>
+                <p>Get a token number after registration.</p>
+            </article>
+
+            <article class="service-card">
+                <span class="service-icon">⏱️</span>
+                <h3>Waiting Time</h3>
+                <p>Check your estimated waiting time.</p>
+            </article>
+
+            <article class="service-card">
+                <span class="service-icon">🗣️</span>
+                <h3>Voice Assistance</h3>
+                <p>Get voice guidance in Telugu and English.</p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- OP REGISTRATION -->
+    <section class="section register-section" id="register">
+
+        <div class="section-heading">
+            <span class="small-tag">PATIENT SERVICES</span>
+            <h2>OP Appointment Registration</h2>
+            <p>Enter your details to generate a demo OP token.</p>
+        </div>
+
+        <form id="registrationForm">
+
+            <!-- REGISTRATION TYPE -->
+            <div class="form-group full-width">
+
+                <label>Select Registration Type</label>
+
+                <div class="form-grid">
+
+                    <label class="account-card">
+                        <input type="radio"
+                               name="registrationType"
+                               value="Non-Emergency"
+                               required>
+                        🟢 Non-Emergency OP
+                        <small>Regular checkups, fever, cold and follow-ups</small>
+                    </label>
+
+                    <label class="account-card">
+                        <input type="radio"
+                               name="registrationType"
+                               value="Emergency">
+                        🔴 Emergency OP
+                        <small>Urgent medical attention required</small>
+                    </label>
+
+                </div>
+
+                <p style="color:red;">
+                    Emergency patients should proceed directly to the
+                    hospital emergency department. Do not wait for online registration.
+                </p>
+
+            </div>
+
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="name">Patient Name</label>
+                    <input type="text" id="name"
+                           maxlength="60"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age"
+                           min="1" max="120"
+                           placeholder="Enter age" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Mobile Number</label>
+                    <input type="tel" id="phone"
+                           maxlength="10"
+                           pattern="[6-9][0-9]{9}"
+                           placeholder="10 digit mobile number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="hospital">Hospital</label>
+                    <select id="hospital" required>
+                        <option value="">Select Hospital</option>
+
+                        <option value="King George Hospital, Visakhapatnam">
+                            King George Hospital, Visakhapatnam
+                        </option>
+
+                        <option value="Government General Hospital, Vijayawada">
+                            Government General Hospital, Vijayawada
+                        </option>
+
+                        <option value="Government Medical College Hospital, Anakapalli">
+                            Government Medical College Hospital, Anakapalli
+                        </option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="department">Department</label>
+                    <select id="department" required>
+                        <option value="">Select Department</option>
+                        <option value="General Medicine">General Medicine</option>
+                        <option value="Cardiology">Cardiology</option>
+                        <option value="Orthopedics">Orthopedics</option>
+                        <option value="Dermatology">Dermatology</option>
+                        <option value="Pediatrics">Pediatrics</option>
+                        <option value="ENT">ENT</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="date">Appointment Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+            </div>
+
+            <button type="submit" class="main-btn submit-btn">
+                Generate OP Token
+            </button>
+
+        </form>
+    </section>
+
+
+    <!-- TOKEN DISPLAY -->
+    <section class="section" id="token">
+
+        <div class="section-heading">
+            <span class="small-tag">YOUR APPOINTMENT</span>
+            <h2>Your OP Token</h2>
+        </div>
+
+        <div id="tokenResult" class="token-card">
+
+            <div class="empty-icon">🎫</div>
+
+            <p>
+                Your token details will appear here after registration.
+            </p>
+
+        </div>
+
+    </section>
+    <!-- WAITING TIME -->
+    <section class="section prediction-section">
+
+        <div class="section-heading">
+            <span class="small-tag">SMART TECHNOLOGY</span>
+            <h2>Smart Queue Prediction</h2>
+        </div>
+
+        <div class="prediction-card">
+
+            <span>⏱️</span>
+
+            <p>Estimated Waiting Time</p>
+
+            <h3 id="waitingTime">--</h3>
+
+            <small>
+                Demonstration estimate based on sample data.
+            </small>
+
+        </div>
+<div class="appointment-actions">
+
+    <button type="button" id="downloadPDF" class="main-btn">
+        Download Appointment PDF
+    </button>
+
+    <div id="qrCodeContainer">
+        <h3>Appointment QR Code</h3>
+        <div id="qrcode"></div>
+    </div>
+
+</div>
+    </section>
+
+
+    <!-- SMART QUEUE DISPLAY -->
+    <section class="section" id="queue">
+
+        <div class="section-heading">
+
+            <span class="small-tag">LIVE QUEUE SYSTEM</span>
+
+            <h2>Smart Queue Display</h2>
+
+            <p>
+                Check the current hospital token status.
+            </p>
+
+        </div>
+
+        <div class="service-grid">
+
+            <div class="prediction-card">
+                <span>🩺</span>
+                <p>Currently Serving</p>
+                <h3 id="currentToken">OP-000</h3>
+            </div>
+
+            <div class="prediction-card">
+                <span>🎫</span>
+                <p>Next Token</p>
+                <h3 id="nextToken">OP-001</h3>
+            </div>
+
+            <div class="prediction-card">
+                <span>👥</span>
+                <p>Patients Waiting</p>
+                <h3 id="patientsWaiting">0</h3>
+            </div>
+
+            <div class="prediction-card">
+                <span>⏱️</span>
+                <p>Estimated Waiting</p>
+                <h3 id="queueWaitingTime">0 min</h3>
+            </div>
+
+        </div>
+
+        <p style="text-align:center; margin-top:20px;">
+            Demo queue information. Not connected to a live hospital.
+        </p>
+
+    </section>
+
+
+    <!-- ADMIN PANEL -->
+    <section class="section" id="adminPanel">
+
+        <div class="section-heading">
+
+            <span class="small-tag">HOSPITAL MANAGEMENT</span>
+
+            <h2>Admin Queue Control</h2>
+
+            <p>
+                Demonstration controls for managing the queue.
+            </p>
+
+        </div>
+
+        <div class="account-card">
+
+            <h3>Admin Login</h3>
+
+            <form id="adminLoginForm">
+
+                <label for="adminUsername">Username</label>
+                <input type="text" id="adminUsername"
+                       placeholder="Enter admin username" required>
+
+                <label for="adminPassword">Password</label>
+                <input type="password" id="adminPassword"
+                       placeholder="Enter admin password" required>
+
+                <button type="submit" class="main-btn">
+                    Admin Login
+                </button>
+
+            </form>
+
+            <p id="adminMessage" role="status"></p>
+
+            <div id="adminControls" hidden>
+
+                <h3>Queue Management</h3>
+
+                <button type="button"
+                        class="main-btn"
+                        id="nextPatientButton">
+                    Call Next Token
+                </button>
+
+                <button type="button"
+                        class="main-btn"
+                        id="resetQueueButton">
+                    Reset Demo Queue
+                </button>
+                     <button type="button" id="adminLogoutButton">
+    Admin Logout
+</button>
+            </div>
+
+        </div>
+
+        <p style="color:red; text-align:center; margin-top:15px;">
+            Demo admin only. Do not use these credentials for a real hospital.
+            Production requires secure server-side authentication.
+        </p>
+
+    </section>
+
+
+    <!-- PATIENT LOGIN AND SIGNUP -->
+    <section class="section account-section" id="account">
+
+        <div class="section-heading">
+
+            <span class="small-tag">PATIENT ACCOUNT</span>
+
+            <h2>Patient Login & Signup</h2>
+
+            <p>
+                Create your account or login to continue.
+            </p>
+
+        </div>
+
+        <div class="account-grid">
+
+            <!-- SIGNUP -->
+            <div class="account-card" id="signupCard">
+
+                <h3>Create New Account</h3>
+
+                <form id="signupForm">
+
+                    <label for="signupName">Full Name</label>
+
+                    <input type="text"
+                           id="signupName"
+                           placeholder="Enter your name"
+                           maxlength="60"
+                           required>
+
+                    <label for="signupPhone">Mobile Number</label>
+
+                    <input type="tel"
+                           id="signupPhone"
+                           placeholder="10 digit mobile number"
+                           pattern="[6-9][0-9]{9}"
+                           maxlength="10"
+                           required>
+
+                    <label for="signupPassword">Create Password</label>
+
+                    <input type="password"
+                           id="signupPassword"
+                           placeholder="Minimum 6 characters"
+                           minlength="6"
+                           required>
+
+                    <button type="submit" class="main-btn submit-btn">
+                        Create Account
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- LOGIN -->
+            <div class="account-card" id="loginCard">
+
+                <h3>Patient Login</h3>
+
+                <form id="loginForm">
+
+                    <label for="loginPhone">Mobile Number</label>
+
+                    <input type="tel"
+                           id="loginPhone"
+                           placeholder="Enter registered mobile number"
+                           pattern="[6-9][0-9]{9}"
+                           maxlength="10"
+                           required>
+
+                    <label for="loginPassword">Password</label>
+
+                    <input type="password"
+                           id="loginPassword"
+                           placeholder="Enter your password"
+                           required>
+
+                    <button type="submit" class="main-btn submit-btn">
+                        Login
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- PATIENT PROFILE -->
+        <div class="account-card profile-card"
+             id="profileCard" hidden>
+
+            <div class="service-icon">👤</div>
+
+            <h3>Welcome</h3>
+
+            <h2 id="profileName"></h2>
+
+            <p id="profilePhone"></p>
+              <!-- PROFILE SUMMARY -->
+
+<div class="profile-summary">
+
+    <div class="summary-card">
+        <span>📅</span>
+        <h3 id="profileAppointmentCount">0</h3>
+        <p>Total Appointments</p>
+    </div>
+
+    <div class="summary-card">
+        <span>📱</span>
+        <h3>Mobile Number</h3>
+        <p id="profileMobile"></p>
+    </div>
+
+    <div class="summary-card">
+        <span>✅</span>
+        <h3>Active</h3>
+        <p>Account Status</p>
+    </div>
+
+</div>
+
+            <button type="button"
+                    class="main-btn"
+                    id="logoutButton">
+                Logout
+            </button>
+
+            <div class="appointment-history">
+                 <p>Total Appointments: <strong id="totalAppointments">0</strong></p>
+                <h3>My Appointment History</h3>
+
+                <div id="appointmentHistory">
+                    <p>No appointments found.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p id="accountMessage"
+           class="account-message"
+           role="status"
+           aria-live="polite"></p>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>🏥 SMART OP CARE</h3>
+
+    <p>
+        Government Hospital Online OP Registration System
+    </p>
+
+    <p>
+        Academic Project Prototype |
+        Not an official government booking service
+    </p>
+
+</footer>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script src="./script1.js"></script>
+</body>
+</html>
